@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<g class="book"><path d="M9 7.5h26a4 4 0 0 1 4 4v26.5H13a4 4 0 0 0-4 4z" fill="#2F6B4F" stroke="#22302B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M9 42a4 4 0 0 1 4-4h26v5.5H13A4 4 0 0 1 9 42z" fill="#FFF9EC" stroke="#22302B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="24.5" cy="21.5" r="7.5" fill="#DDEBC4" stroke="#22302B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="23.2" cy="23.6" rx="4.6" ry="3.4" fill="#22302B"/><circle cx="27" cy="19.8" r="2.7" fill="#22302B"/><path d="M29.4 19.2l2.6.9-2.6.9z" fill="#F2B632"/><path d="M19 23.2l-2.6 1.8 3.4.4z" fill="#22302B"/><circle cx="27.6" cy="19.3" r=".7" fill="#FFF9EC"/>
+<path d="M12.5 11.5h6c.9 0 .9 1.5 0 1.5h-4.8c-.8 0-1.2.4-1.2 1.2v6c0 .9-1.5.9-1.5 0v-6.2c0-1.4 0-2.5 1.5-2.5z" fill="#FFFFFF" opacity=".5"/></g>
+<g class="bookmark"><path d="M31 5.5v15l3.5-3 3.5 3v-15z" fill="#D9483B" stroke="#22302B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g></svg>

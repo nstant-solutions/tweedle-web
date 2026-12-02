@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<path class="scribble" d="M7 40.5l4.5 3.5 8-8" fill="none" stroke="#2F6B4F" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="pencil"><g transform="rotate(-45 26 22)">
+<rect x="4" y="16" width="8" height="12" rx="3.5" fill="#EE8E86" stroke="#22302B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="10.5" y="16" width="5.5" height="12" fill="#C9D1D6" stroke="#22302B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16 16h20v12H16z" fill="#F2B632" stroke="#22302B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M16 24h20" stroke="#D99A1E" stroke-width="2.5"/><path d="M17.5 19h17" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+<path d="M36 16l9 6-9 6z" fill="#F3D5A6" stroke="#22302B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M42 20.1l3 1.9-3 1.9z" fill="#22302B"/></g></g></svg>

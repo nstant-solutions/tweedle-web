@@ -2,18 +2,315 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tweedle</title>
-<style>
-  body { margin: 0; background: #F6EFE0; color: #22302B; font: 17px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
-  h1 { font-family: Georgia, serif; color: #2F6B4F; font-size: 2em; margin-top: 0; }
-  a { color: #2F6B4F; }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tweedle: Bird Logic Puzzle · Find the hidden birds</title>
+<meta name="description" content="Tweedle is a calm hex logic puzzle for iPhone and Android. Listen for hidden birds, follow the rings and catch every bird without a blind guess. Free, offline, no timers.">
+<link rel="canonical" href="https://nstant-solutions.github.io/tweedle-web/">
+<meta name="theme-color" content="#22523C">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6841468401">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tweedle">
+<meta property="og:title" content="Tweedle: Bird Logic Puzzle">
+<meta property="og:description" content="Listen for hidden birds on a hex meadow and catch them by deduction. A calm daily logic puzzle for iPhone and Android.">
+<meta property="og:url" content="https://nstant-solutions.github.io/tweedle-web/">
+<meta property="og:image" content="https://nstant-solutions.github.io/tweedle-web/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dee the chickadee listening on a meadow of hex tiles, surrounded by birds">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tweedle: Bird Logic Puzzle">
+<meta name="twitter:description" content="Listen for hidden birds on a hex meadow and catch them by deduction.">
+<meta name="twitter:image" content="https://nstant-solutions.github.io/tweedle-web/assets/img/og.jpg">
+
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/shots/phone_1_listen.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="assets/site.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nstant-solutions.github.io/tweedle-web/#org",
+      "name": "nstant",
+      "url": "https://nstant-solutions.github.io/tweedle-web/",
+      "logo": "https://nstant-solutions.github.io/tweedle-web/assets/img/icon-512.png",
+      "email": "nstantsolutions@gmail.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nstant-solutions.github.io/tweedle-web/#site",
+      "name": "Tweedle",
+      "url": "https://nstant-solutions.github.io/tweedle-web/",
+      "publisher": { "@id": "https://nstant-solutions.github.io/tweedle-web/#org" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": ["VideoGame", "MobileApplication"],
+      "@id": "https://nstant-solutions.github.io/tweedle-web/#app",
+      "name": "Tweedle: Bird Logic Puzzle",
+      "alternateName": "Tweedle",
+      "description": "A calm logic puzzle played on a meadow of hex tiles. Tap a tile to listen and it tells you how many steps away the nearest bird is. Each listen draws a ring; the birds sit where the rings meet.",
+      "url": "https://nstant-solutions.github.io/tweedle-web/",
+      "image": "https://nstant-solutions.github.io/tweedle-web/assets/img/og.jpg",
+      "screenshot": [
+        "https://nstant-solutions.github.io/tweedle-web/assets/shots/phone_1_listen.webp",
+        "https://nstant-solutions.github.io/tweedle-web/assets/shots/phone_5_daily.webp",
+        "https://nstant-solutions.github.io/tweedle-web/assets/shots/phone_6_trail.webp",
+        "https://nstant-solutions.github.io/tweedle-web/assets/shots/phone_4_life_list.webp"
+      ],
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "genre": ["Puzzle", "Logic", "Board"],
+      "gamePlatform": ["iOS", "Android"],
+      "operatingSystem": "iOS, Android",
+      "playMode": "SinglePlayer",
+      "contentRating": "4+",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "category": "free" },
+      "installUrl": ["https://apps.apple.com/app/id6841468401", "https://play.google.com/store/apps/details?id=com.nstant.tweedle"],
+      "sameAs": ["https://apps.apple.com/app/id6841468401", "https://play.google.com/store/apps/details?id=com.nstant.tweedle"],
+      "publisher": { "@id": "https://nstant-solutions.github.io/tweedle-web/#org" },
+      "author": { "@id": "https://nstant-solutions.github.io/tweedle-web/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do you play Tweedle?", "acceptedAnswer": { "@type": "Answer", "text": "Tap a tile to listen. It shows how many steps away the nearest bird is, and draws a ring of tiles at that distance. Birds sit where the rings meet. When you're sure, tap the bird to catch it. Catching is free, so the fewer listens you need, the more stars you earn." } },
+        { "@type": "Question", "name": "Is Tweedle free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tweedle is free to play with optional ads. One-time purchases remove full-screen ads, give you a Song Jar that never runs dry, or add a few extras. There are no subscriptions." } },
+        { "@type": "Question", "name": "Does it work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every patch, including the daily Dawn Chorus, plays without a connection. Your progress stays on your device." } },
+        { "@type": "Question", "name": "Is there a new puzzle every day?", "acceptedAnswer": { "@type": "Answer", "text": "Every morning brings a new Dawn Chorus patch, the same for every player. Keep your streak going, with freezes for the days life gets busy." } },
+        { "@type": "Question", "name": "Do I need to know about birds?", "acceptedAnswer": { "@type": "Answer", "text": "Not at all. Tweedle is a logic puzzle first. You'll pick up the birds, their habits and their songs along the way." } }
+      ]
+    }
+  ]
+}
+</script>
 </head>
-<body><main>
-<h1>Tweedle</h1>
-<p>A calm hex logic puzzle: listen for hidden birds and catch them by deduction.</p>
-<p><a href="privacy/">Privacy policy</a> · <a href="mailto:nstantsolutions@gmail.com">Contact</a></p>
-</main></body>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Tweedle home"><img src="assets/img/icon-192.png" width="38" height="38" alt="">Tweedle</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#play">How to play</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+      <a href="#birds">Birds</a>
+    </nav>
+    <a class="nav-cta" href="#get" data-store-auto>Get the app</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true">
+      <i class="hex-float" style="--s:340px;left:-90px;top:60px;--a:.05;--d:26s;--x:30px;--y:-40px"></i>
+      <i class="hex-float" style="--s:180px;left:38%;top:-50px;--a:.04;--d:19s;--x:-20px;--y:30px;--rot:-10deg"></i>
+      <i class="hex-float" style="--s:420px;right:-140px;top:-80px;--a:.06;--d:30s;--x:-40px;--y:30px"></i>
+      <i class="hex-float" style="--s:240px;right:6%;bottom:40px;--a:.05;--d:24s;--x:20px;--y:-20px;--rot:12deg"></i>
+      <i class="hex-float" style="--s:140px;left:12%;bottom:90px;--a:.07;--d:17s"></i>
+    </div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i>A new puzzle every dawn</span>
+        <h1 id="hero-title">Find the <em>hidden<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 70 4, 150 4, 296 12"/></svg></em> birds.</h1>
+        <p class="lede">Tweedle is a calm logic puzzle on a meadow of hex tiles. Listen, follow the rings, and catch every bird without a single blind guess.</p>
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/app/id6841468401" data-store="ios" aria-label="Download Tweedle on the App Store">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+            <span><small>Download on the</small><b>App Store</b></span>
+          </a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.nstant.tweedle" data-store="android" aria-label="Get Tweedle on Google Play">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D3FF" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FFC800" d="m16.8 8.6 3.6 2c1 .6 1 2.1 0 2.7l-3.6 2L13.4 12z"/><path fill="#00E676" d="M3.6 1.8c.3-.2.8-.2 1.2 0l12 6.8-3.4 3.4z"/><path fill="#FF3D47" d="m13.4 12 3.4 3.4-12 6.8c-.4.2-.9.2-1.2 0z"/></svg>
+            <span><small>GET IT ON</small><b>Google Play</b></span>
+          </a>
+        </div>
+        <ul class="facts" aria-label="At a glance">
+          <li>Free to play</li><li>Plays offline</li><li>No timers</li><li>24 birds to find</li>
+        </ul>
+      </div>
+
+      <div class="hero-stage" id="stage" aria-hidden="true">
+        <div class="ripples">
+          <span style="--c:var(--r1);--delay:0s"></span>
+          <span style="--c:var(--r2);--delay:2s"></span>
+          <span style="--c:var(--r3);--delay:4s"></span>
+        </div>
+        <div class="phone hero-phone" id="hero-phone">
+          <img src="assets/shots/phone_1_listen.webp" width="929" height="2019" alt="" fetchpriority="high">
+        </div>
+        <img class="peek" src="assets/img/call.svg" alt="" style="--w:150px;right:0;top:38%;--d:3.6s;--r0:-4deg;--r1:2deg">
+        <img class="peek" src="assets/birds/cardinal.svg" alt="" style="--w:118px;left:0;top:60%;--d:4.4s">
+        <img class="peek" src="assets/birds/bluebird.svg" alt="" style="--w:96px;left:8%;top:12%;--d:5s;--r1:-4deg">
+        <img class="peek" src="assets/birds/oriole.svg" alt="" style="--w:84px;right:6%;top:4%;--d:4.8s">
+        <svg class="note" style="right:16%;top:30%;--d:6s;--delay:.5s" viewBox="0 0 24 24" fill="currentColor"><path d="M9 3v11.6A3.5 3.5 0 1 0 11 18V8h7V3z"/></svg>
+        <svg class="note" style="right:24%;top:22%;--d:7.5s;--delay:2.4s;--dx:-30px" viewBox="0 0 24 24" fill="currentColor"><path d="M8 4v10.6A3.5 3.5 0 1 0 10 18V8l9-2v7.6A3.5 3.5 0 1 0 21 17V2z"/></svg>
+        <svg class="note" style="left:20%;top:44%;--d:8s;--delay:4.2s;--dx:-50px" viewBox="0 0 24 24" fill="currentColor"><path d="M9 3v11.6A3.5 3.5 0 1 0 11 18V8h7V3z"/></svg>
+      </div>
+    </div>
+    <svg class="hero-hill" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 52 C 240 10 420 10 720 46 S 1200 86 1440 30 L1440 90 L0 90 Z"/></svg>
+  </section>
+
+  <!-- TRY IT -->
+  <section class="section" id="play" aria-labelledby="play-title">
+    <div class="wrap play">
+      <div class="reveal">
+        <span class="kicker">Try a patch</span>
+        <h2 id="play-title">One bird is hiding. Can you find it?</h2>
+        <p class="section-lede">This is the whole game in one small meadow. Tap a tile to listen.</p>
+        <ol class="steps" id="steps">
+          <li class="on"><img src="assets/icons/listen.svg" alt="" width="56" height="56"><div><b>Listen</b><span>Each tile tells you how many steps away the nearest bird is.</span></div></li>
+          <li><img src="assets/icons/mark.svg" alt="" width="56" height="56"><div><b>Follow the rings</b><span>Every listen draws a ring. The bird sits where the rings meet.</span></div></li>
+          <li><img src="assets/icons/star.svg" alt="" width="56" height="56"><div><b>Catch it</b><span>Tap the bird's tile when you're sure. Fewer listens, more stars.</span></div></li>
+        </ol>
+      </div>
+
+      <div class="board-card reveal" style="--rv:.15s" id="demo">
+        <div class="board-top">
+          <h3>Patch 1 <small>Backyard</small></h3>
+          <div class="pills">
+            <span class="pill" title="Listens used"><img src="assets/icons/listen.svg" alt=""><span id="listens">0</span>&nbsp;· par 3</span>
+            <button class="icon-btn" id="sound" type="button" aria-pressed="true" aria-label="Sound"><img src="assets/icons/sound.svg" alt=""></button>
+          </div>
+        </div>
+        <div class="board" id="board" aria-label="Hex meadow. Tap a tile to listen."></div>
+        <div class="dee-says" id="dee">
+          <img src="assets/img/idle.svg" alt="" width="56" height="56">
+          <div><b>Dee</b><p id="dee-text" aria-live="polite">A bird is hiding in the grass. Tap any tile to listen.</p></div>
+        </div>
+        <div class="result" id="result" aria-hidden="true">
+          <div class="result-inner">
+            <img class="found" id="found-bird" src="assets/birds/robin.svg" alt="">
+            <h3 id="result-title">Found it!</h3>
+            <div class="stars" id="stars"><img src="assets/icons/star.svg" alt=""><img src="assets/icons/star.svg" alt=""><img src="assets/icons/star.svg" alt=""></div>
+            <p id="result-text">You found the American robin.</p>
+            <div class="result-actions">
+              <button class="btn btn-ghost" id="again" type="button">New patch</button>
+              <a class="btn btn-primary" href="#get">Play hundreds more</a>
+            </div>
+          </div>
+        </div>
+        <div class="confetti" id="confetti" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features" aria-labelledby="features-title" style="padding-top:20px">
+    <div class="wrap">
+      <div class="center reveal">
+        <span class="kicker">Inside the app</span>
+        <h2 id="features-title">Everything a quiet morning needs</h2>
+        <p class="section-lede">A puzzle you can finish with your coffee, and a meadow that keeps growing.</p>
+      </div>
+      <div class="bento">
+        <article class="card c-daily reveal">
+          <h3>A new puzzle every dawn</h3>
+          <p>The Dawn Chorus: one patch a day, the same for everyone. Keep a streak, lean on freezes for busy days, and share your result.</p>
+          <div class="phone mini-phone"><img src="assets/shots/phone_5_daily.webp" width="929" height="2019" loading="lazy" alt="The Dawn Chorus screen with a 12-day streak and today's quests"></div>
+        </article>
+        <article class="card c-trail reveal" style="--rv:.1s">
+          <h3>Wander an endless trail</h3>
+          <p>From the Backyard through Woodland, Riverside, Marsh and Coast. The meadows grow, and so do the birds.</p>
+          <div class="phone mini-phone"><img src="assets/shots/phone_6_trail.webp" width="929" height="2019" loading="lazy" alt="The trail map winding through chapters of patches"></div>
+        </article>
+        <article class="card c-life reveal">
+          <div style="padding-bottom:36px">
+            <h3>Fill your life list</h3>
+            <p>Every family has a habit: woodpeckers sit on trees, kingfishers beside water. Catch them all, from robins to legendary visitors, each with a field guide card and its song.</p>
+            <div class="chip-row"><span class="chip">24 species</span><span class="chip">Field guide cards</span><span class="chip">Bird calls</span><span class="chip">Badges</span></div>
+          </div>
+          <div class="phone mini-phone"><img src="assets/shots/phone_4_life_list.webp" width="929" height="2019" loading="lazy" alt="The life list of collected bird species"></div>
+        </article>
+        <article class="card c-calm reveal" style="--rv:.1s">
+          <h3>Calm by design</h3>
+          <ul class="calm-list">
+            <li><img src="assets/icons/lock.svg" alt="">No timers, ever</li>
+            <li><img src="assets/icons/trail.svg" alt="">Plays fully offline</li>
+            <li><img src="assets/icons/hint.svg" alt="">Gentle hints when stuck</li>
+            <li><img src="assets/icons/feather.svg" alt="">Reduced motion option</li>
+            <li><img src="assets/icons/mark.svg" alt="">Color-blind rings</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="center reveal">
+        <span class="kicker">Questions</span>
+        <h2 id="faq-title">Good to know</h2>
+      </div>
+      <div class="faq reveal">
+        <details open><summary>How do you play Tweedle?</summary><p>Tap a tile to listen. It shows how many steps away the nearest bird is, and draws a ring of tiles at that distance. Birds sit where the rings meet. When you're sure, tap the bird to catch it. Catching is free, so the fewer listens you need, the more stars you earn.</p></details>
+        <details><summary>Is Tweedle free?</summary><p>Yes. Tweedle is free to play with optional ads. One-time purchases remove full-screen ads, give you a Song Jar that never runs dry, or add a few extras. There are no subscriptions.</p></details>
+        <details><summary>Does it work offline?</summary><p>Yes. Every patch, including the daily Dawn Chorus, plays without a connection. Your progress stays on your device.</p></details>
+        <details><summary>Is there a new puzzle every day?</summary><p>Every morning brings a new Dawn Chorus patch, the same for every player. Keep your streak going, with freezes for the days life gets busy.</p></details>
+        <details><summary>Do I need to know about birds?</summary><p>Not at all. Tweedle is a logic puzzle first. You'll pick up the birds, their habits and their songs along the way.</p></details>
+        <details><summary>I need help, or found a bug.</summary><p>We'd love to hear from you. Visit <a href="support/">Support</a> or write to <a href="mailto:nstantsolutions@gmail.com">nstantsolutions@gmail.com</a>.</p></details>
+      </div>
+    </div>
+  </section>
+  <!-- BIRDS -->
+  <section class="parade" id="birds" aria-labelledby="birds-title">
+    <div class="wrap center reveal">
+      <span class="kicker">The life list</span>
+      <h2 id="birds-title" style="font-size:clamp(38px,4.8vw,62px)">Meet the meadow</h2>
+      <p class="section-lede">Twenty-four birds are waiting to be found. Tap one to hear it sing.</p>
+    </div>
+    <div class="lanes" id="lanes"></div>
+  </section>
+
+  <!-- FINALE -->
+  <section class="finale" id="get" aria-labelledby="get-title">
+    <div class="finale-bg" role="img" aria-label="A meadow of hex tiles with Dee the chickadee singing among cardinals, bluebirds and kingfishers"></div>
+    <div class="finale-card wrap reveal">
+      <h2 id="get-title">The birds are waiting.</h2>
+      <p>Free on iPhone and Android. One-time purchases, never a subscription.</p>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/app/id6841468401" data-store="ios" aria-label="Download Tweedle on the App Store">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.nstant.tweedle" data-store="android" aria-label="Get Tweedle on Google Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D3FF" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FFC800" d="m16.8 8.6 3.6 2c1 .6 1 2.1 0 2.7l-3.6 2L13.4 12z"/><path fill="#00E676" d="M3.6 1.8c.3-.2.8-.2 1.2 0l12 6.8-3.4 3.4z"/><path fill="#FF3D47" d="m13.4 12 3.4 3.4-12 6.8c-.4.2-.9.2-1.2 0z"/></svg>
+          <span><small>GET IT ON</small><b>Google Play</b></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/icon-192.png" width="38" height="38" alt="">Tweedle</a>
+    <nav aria-label="Footer">
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy policy</a>
+      <a href="terms/">Terms of use</a>
+      <a href="mailto:nstantsolutions@gmail.com">Contact</a>
+    </nav>
+    <p class="legal">© 2026 nstant. Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
 </html>

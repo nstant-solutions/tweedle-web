@@ -1,0 +1,13 @@
+# app-ads.txt for Tweedle (build spec 18.20). Draft: it only works at the ROOT of the
+# developer website's domain (https://<domain>/app-ads.txt), and the Play and App Store listings
+# must name that website. On GitHub Pages that means a user site (a repo called
+# nstant-solutions.github.io) or a custom domain, not the /tweedle-web/ project path.
+#
+# AdMob (Google), always required:
+google.com, pub-8434792450126573, DIRECT, f08c47fec0942fa0
+#
+# Add one line per mediation partner once its account exists. Each partner shows the exact line
+# in its dashboard (AppLovin: Account > Keys / app-ads.txt, Unity: Monetize > app-ads.txt,
+# ironSource/LevelPlay: Setup > app-ads.txt, Meta: Monetization Manager). Examples of the shape:
+# applovin.com, <publisher id>, DIRECT, <certification id>
+# unity.com, <publisher id>, DIRECT, <certification id>
