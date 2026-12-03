@@ -34,14 +34,17 @@
       d.open = true;
       const h = body.scrollHeight;
       d._anim = body.animate(
-        [{ height: '0px', opacity: 0, transform: 'translateY(-8px)' }, { height: `${h}px`, opacity: 1, transform: 'none' }],
+        [{ height: '0px', paddingBottom: '0px', opacity: 0, transform: 'translateY(-8px)' },
+         { height: `${h}px`, paddingBottom: '22px', opacity: 1, transform: 'none' }],
         { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' });
     } else {
       const h = body.offsetHeight;
-      d._anim = body.animate(
-        [{ height: `${h}px`, opacity: 1 }, { height: '0px', opacity: 0 }],
-        { duration: 300, easing: 'cubic-bezier(.4,0,.6,1)' });
-      d._anim.onfinish = () => { d.open = false; };
+      const anim = d._anim = body.animate(
+        [{ height: `${h}px`, paddingBottom: '22px', opacity: 1 },
+         { height: '0px', paddingBottom: '0px', opacity: 0 }],
+        { duration: 320, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'forwards' });
+      // Hold the collapsed frame until the details element is closed, then drop the animation.
+      anim.onfinish = () => { d.open = false; anim.cancel(); };
     }
   };
   faqs.forEach(d => d.querySelector('summary').addEventListener('click', e => {
