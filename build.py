@@ -73,7 +73,7 @@ def shell(title, desc, canonical, base, body, noindex=False):
       <a href="{base}support/">Support</a>
       <a href="{base}privacy/">Privacy policy</a>
       <a href="{base}terms/">Terms of use</a>
-      <a href="mailto:nstantsolutions@gmail.com">Contact</a>
+      <a href="mailto:dee@playtweedle.com">Contact</a>
     </nav>
     <p class="legal">© 2026 nstant. Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
   </div>
