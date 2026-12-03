@@ -7,7 +7,7 @@ The landing page (index.html) is written by hand and is not touched.
 import pathlib
 
 ROOT = pathlib.Path(__file__).parent
-SITE = "https://nstant-solutions.github.io/tweedle-web/"
+SITE = "https://playtweedle.com/"
 
 PAGES = [
     # slug, source, title, heading, intro, description, peek bird
@@ -112,7 +112,7 @@ def main():
         print("wrote", out.relative_to(ROOT))
 
     # 404: GitHub Pages serves it at any depth, so links use absolute paths.
-    base = "/tweedle-web/"
+    base = "/"
     body = f"""<main id="main">
   <section class="doc-hero" style="min-height:100vh;display:grid;place-items:center;text-align:center;padding:120px 0 80px">
     <div class="wrap">

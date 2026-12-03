@@ -1,7 +1,7 @@
 {
   "name": "Tweedle: Bird Logic Puzzle",
   "short_name": "Tweedle",
-  "start_url": "/tweedle-web/",
+  "start_url": "/",
   "display": "browser",
   "background_color": "#F6EFE0",
   "theme_color": "#22523C",

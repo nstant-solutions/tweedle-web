@@ -1,7 +1,7 @@
 # tweedle-web
 
-The Tweedle website, served by GitHub Pages from `main`:
-https://nstant-solutions.github.io/tweedle-web/
+The Tweedle website, served by GitHub Pages from `main` at its custom domain (DNS at GoDaddy):
+https://playtweedle.com/ (the old nstant-solutions.github.io/tweedle-web/ address redirects here)
 
 Plain static files, no build step needed to serve. Design: Figma file `5adW4TOhySDXEmhu2KrLVm`,
 page "Website · landing". Colors and type follow `docs/design/tokens.json` in the game repo.

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nstant-solutions.github.io/tweedle-web/sitemap.xml
+Sitemap: https://playtweedle.com/sitemap.xml
