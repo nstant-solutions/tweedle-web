@@ -4,6 +4,53 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const base = document.currentScript ? new URL('.', document.currentScript.src).href : 'assets/';
 
+  /* ---------- Loader: Dee hops until the page has loaded, then flies off ---------- */
+  const loader = $('#loader');
+  if (loader) {
+    let gone = false;
+    const lift = () => {
+      if (gone) return;
+      gone = true;
+      const wait = Math.max(0, 900 - performance.now()); // don't flash on fast loads
+      setTimeout(() => {
+        loader.classList.add('done');
+        document.body.classList.remove('is-loading');
+        setTimeout(() => loader.remove(), 1200);
+      }, reduce ? 0 : wait);
+    };
+    if (document.readyState === 'complete') lift(); else addEventListener('load', lift, { once: true });
+    setTimeout(lift, 3500); // never hold the page longer than this
+  }
+
+  /* ---------- FAQ: smooth open and close, one at a time ---------- */
+  const faqs = [...document.querySelectorAll('.faq details')];
+  const toggle = (d, open) => {
+    const body = d.querySelector('p');
+    d._anim?.cancel();
+    if (open === d.classList.contains('is-open')) return;
+    d.classList.toggle('is-open', open);
+    if (reduce) { d.open = open; return; }
+    if (open) {
+      d.open = true;
+      const h = body.scrollHeight;
+      d._anim = body.animate(
+        [{ height: '0px', opacity: 0, transform: 'translateY(-8px)' }, { height: `${h}px`, opacity: 1, transform: 'none' }],
+        { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    } else {
+      const h = body.offsetHeight;
+      d._anim = body.animate(
+        [{ height: `${h}px`, opacity: 1 }, { height: '0px', opacity: 0 }],
+        { duration: 300, easing: 'cubic-bezier(.4,0,.6,1)' });
+      d._anim.onfinish = () => { d.open = false; };
+    }
+  };
+  faqs.forEach(d => d.querySelector('summary').addEventListener('click', e => {
+    e.preventDefault();
+    const open = !d.classList.contains('is-open');
+    if (open) faqs.forEach(o => o !== d && toggle(o, false));
+    toggle(d, open);
+  }));
+
   /* ---------- Smart store link: the header CTA goes straight to the right store on phones ---------- */
   const ua = navigator.userAgent;
   const os = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ? 'ios' : /Android/.test(ua) ? 'android' : null;

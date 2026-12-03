@@ -98,7 +98,20 @@
 }
 </script>
 </head>
-<body>
+<body class="is-loading">
+<noscript><style>.loader{display:none}.is-loading .hero *{animation-play-state:running!important}</style></noscript>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-stage">
+    <span class="lr" style="--c:var(--r1)"></span>
+    <span class="lr" style="--c:var(--r2);--dl:.6s"></span>
+    <span class="lr" style="--c:var(--r3);--dl:1.2s"></span>
+    <i class="loader-shadow"></i>
+    <div class="loader-bird"><img src="assets/img/call.svg" alt="" width="132" height="132"></div>
+    <svg class="loader-note" style="--nx:58px;--dl:.2s" viewBox="0 0 24 24" fill="currentColor"><path d="M9 3v11.6A3.5 3.5 0 1 0 11 18V8h7V3z"/></svg>
+    <svg class="loader-note" style="--nx:82px;--dl:.9s" viewBox="0 0 24 24" fill="currentColor"><path d="M8 4v10.6A3.5 3.5 0 1 0 10 18V8l9-2v7.6A3.5 3.5 0 1 0 21 17V2z"/></svg>
+  </div>
+  <p class="loader-text">Listening for birds<span>.</span><span>.</span><span>.</span></p>
+</div>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
@@ -258,7 +271,7 @@
         <h2 id="faq-title">Good to know</h2>
       </div>
       <div class="faq reveal">
-        <details open><summary>How do you play Tweedle?</summary><p>Tap a tile to listen. It shows how many steps away the nearest bird is, and draws a ring of tiles at that distance. Birds sit where the rings meet. When you're sure, tap the bird to catch it. Catching is free, so the fewer listens you need, the more stars you earn.</p></details>
+        <details open class="is-open"><summary>How do you play Tweedle?</summary><p>Tap a tile to listen. It shows how many steps away the nearest bird is, and draws a ring of tiles at that distance. Birds sit where the rings meet. When you're sure, tap the bird to catch it. Catching is free, so the fewer listens you need, the more stars you earn.</p></details>
         <details><summary>Is Tweedle free?</summary><p>Yes. Tweedle is free to play with optional ads. One-time purchases remove full-screen ads, give you a Song Jar that never runs dry, or add a few extras. There are no subscriptions.</p></details>
         <details><summary>Does it work offline?</summary><p>Yes. Every patch, including the daily Dawn Chorus, plays without a connection. Your progress stays on your device.</p></details>
         <details><summary>Is there a new puzzle every day?</summary><p>Every morning brings a new Dawn Chorus patch, the same for every player. Keep your streak going, with freezes for the days life gets busy.</p></details>
